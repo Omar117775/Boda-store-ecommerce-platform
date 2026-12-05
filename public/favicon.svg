@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#183B35"/>
+  <rect x="14" y="14" width="36" height="36" fill="none" stroke="#C5A66A" stroke-width="1.8" opacity="0.7"/>
+  <rect x="14" y="14" width="36" height="36" fill="none" stroke="#C5A66A" stroke-width="1.8" opacity="0.7"
+        transform="rotate(45 32 32)"/>
+  <text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+        font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600"
+        fill="#F4EFE6">B</text>
+</svg>
